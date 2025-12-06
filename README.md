@@ -26,3 +26,9 @@ Halaman manajemen data
 Operasi CRUD terintegrasi
 
 Tujuan utama: membangun aplikasi web dasar yang mempraktikkan manipulasi data menggunakan PHP dan MySQL secara langsung.
+
+---
+
+# tampilan Web:
+<img width="1901" height="960" alt="image" src="https://github.com/user-attachments/assets/9afcb696-92c3-4cdb-8b26-f0fa3e56321c" />
+<img width="1918" height="501" alt="image" src="https://github.com/user-attachments/assets/4b937fa7-0d11-410d-b754-7f57ec78d421" />
